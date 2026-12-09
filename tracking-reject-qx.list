@@ -66,3 +66,6 @@ host-suffix, omtrdc.net
 host-suffix, 2o7.net
 host-suffix, adjust.com
 host-suffix, appsflyer.com
+
+# === 合规平台-通过Cookkie确认用户授权，可屏蔽，如后期发现部分网站信息不显示，可以去掉 ===
+host-suffix, cookieinformation.com
