@@ -1,7 +1,38 @@
 # ==========================================
-# Pure Tracking & Telemetry Domain List
+# Pure Tracking, Telemetry & Cookie CMP List
 # Policy: REJECT (Recommended)
 # ==========================================
+
+# === Cookie 隐私合规弹窗管理平台 (CMP) ===
+host-suffix, cookieinformation.com
+host-suffix, cookiebot.com
+host-suffix, onetrust.com
+host-suffix, cookielaw.org
+host-suffix, optanon.mgr.consensu.org
+host-suffix, trustarc.com
+host-suffix, truste.com
+host-suffix, quantcast.com
+host-suffix, consensu.org
+host-suffix, didomi.io
+host-suffix, usercentrics.eu
+host-suffix, usercentrics.com
+host-suffix, sourcepoint.mgr.consensu.org
+host-suffix, sp-prod.net
+host-suffix, termly.io
+host-suffix, iubenda.com
+host-suffix, osano.com
+host-suffix, civiccomputing.com
+host-suffix, complianz.io
+host-suffix, cookieyes.com
+host-suffix, gdpr-legal-cookie.com
+host-suffix, consentmanager.net
+host-suffix, evidon.com
+host-suffix, crownpeak.com
+host-suffix, securiti.ai
+host-suffix, ketch.com
+host-suffix, transcent.io
+host-suffix, ensighten.com
+host-suffix, tealiumiq.com
 
 # === B2B 营销与邮件已读像素追踪 ===
 host-suffix, clickdimensions.com
@@ -66,6 +97,3 @@ host-suffix, omtrdc.net
 host-suffix, 2o7.net
 host-suffix, adjust.com
 host-suffix, appsflyer.com
-
-# === 合规平台-通过Cookkie确认用户授权，可屏蔽，如后期发现部分网站信息不显示，可以去掉 ===
-host-suffix, cookieinformation.com
