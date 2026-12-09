@@ -1,1 +1,68 @@
+# ==========================================
+# Pure Tracking & Telemetry Domain List
+# Policy: REJECT (Recommended)
+# ==========================================
 
+# === B2B 营销与邮件已读像素追踪 ===
+host-suffix, clickdimensions.com
+host-suffix, mktoresp.com
+host-suffix, pardot.com
+host-suffix, eloqua.com
+host-suffix, hs-analytics.net
+host-suffix, hs-banner.com
+host-suffix, hscollectedforms.net
+host-suffix, track.hubspot.com
+host-suffix, ml314.com
+host-suffix, bizible.com
+host-suffix, demandbase.com
+host-suffix, 6sc.co
+host-suffix, clearbit.com
+host-suffix, zoominfo.com
+
+# === 独立邮件开信率追踪插件 ===
+host-suffix, mailtrack.io
+host-suffix, yesware.com
+host-suffix, bananatag.com
+host-suffix, streak.com
+host-suffix, mixmax.com
+host-suffix, boomeranggmail.com
+host-suffix, cirrushq.com
+host-suffix, getsidekick.com
+host, o.aolcdn.com
+
+# === 网页行为热力图与会话录制分析 ===
+host-suffix, hotjar.com
+host-suffix, hotjar.io
+host-suffix, mouseflow.com
+host-suffix, fullstory.com
+host-suffix, crazyegg.com
+host-suffix, luckyorange.com
+host-suffix, clarity.ms
+host-suffix, heap.io
+host-suffix, heapanalytics.com
+host-suffix, mixpanel.com
+host-suffix, amplitude.com
+host-suffix, segment.io
+host-suffix, segment.com
+
+# === 跨站数据经纪商与广告归因遥测 ===
+host-suffix, doubleclick.net
+host-suffix, google-analytics.com
+host-suffix, googletagmanager.com
+host-suffix, scorecardresearch.com
+host-suffix, criteo.com
+host-suffix, criteo.net
+host-suffix, taboola.com
+host-suffix, outbrain.com
+host-suffix, rubiconproject.com
+host-suffix, pubmatic.com
+host-suffix, openx.net
+host-suffix, adnxs.com
+host-suffix, bluekai.com
+host-suffix, krxd.net
+host-suffix, exelator.com
+host-suffix, demdex.net
+host-suffix, omtrdc.net
+host-suffix, 2o7.net
+host-suffix, adjust.com
+host-suffix, appsflyer.com
