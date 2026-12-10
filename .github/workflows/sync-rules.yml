@@ -1,0 +1,66 @@
+name: Sync QX Rule List to Loon/Shadowrocket
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'tracking-reject-qx.list'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Convert QX format to Surge/Loon/Shadowrocket format
+        run: |
+          python3 - <<'EOF'
+          import re
+          from pathlib import Path
+
+          src = Path("tracking-reject-qx.list")
+          dst = Path("tracking-reject-loon-sr.list")
+
+          out_lines = []
+          for raw_line in src.read_text(encoding="utf-8").splitlines():
+              stripped = raw_line.strip()
+
+              # 保留空行和注释行（包括被注释掉的规则行）
+              if not stripped or stripped.startswith("#"):
+                  out_lines.append(raw_line)
+                  continue
+
+              # 匹配形如: host-suffix, example.com 或 host-keyword, analytics.
+              m = re.match(r"^\s*(host-suffix|host-keyword|host)\s*,\s*([^,\s#]+)\s*$", raw_line, re.IGNORECASE)
+              if m:
+                  rule_type = m.group(1).lower()
+                  target = m.group(2).strip()
+                  mapping = {
+                      "host-suffix": "DOMAIN-SUFFIX",
+                      "host-keyword": "DOMAIN-KEYWORD",
+                      "host": "DOMAIN",
+                  }
+                  out_lines.append(f"{mapping[rule_type]},{target}")
+              else:
+                  out_lines.append(raw_line)
+
+          dst.write_text("\n".join(out_lines) + "\n", encoding="utf-8")
+          EOF
+
+      - name: Commit and push updated file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tracking-reject-loon-sr.list
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: sync tracking-reject-loon-sr.list from QX list"
+            git push
+          fi
