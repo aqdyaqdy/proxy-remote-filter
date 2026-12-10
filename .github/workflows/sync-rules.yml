@@ -16,7 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Convert QX format to Surge/Loon/Shadowrocket format
         run: |
@@ -31,12 +34,10 @@ jobs:
           for raw_line in src.read_text(encoding="utf-8").splitlines():
               stripped = raw_line.strip()
 
-              # 保留空行和注释行（包括被注释掉的规则行）
               if not stripped or stripped.startswith("#"):
                   out_lines.append(raw_line)
                   continue
 
-              # 匹配形如: host-suffix, example.com 或 host-keyword, analytics.
               m = re.match(r"^\s*(host-suffix|host-keyword|host)\s*,\s*([^,\s#]+)\s*$", raw_line, re.IGNORECASE)
               if m:
                   rule_type = m.group(1).lower()
