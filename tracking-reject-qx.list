@@ -97,3 +97,27 @@ host-suffix, omtrdc.net
 host-suffix, 2o7.net
 host-suffix, adjust.com
 host-suffix, appsflyer.com
+
+# === 本地原有推送、广告与统计（完整保留） ===
+#个性化推送
+host-suffix, getui.com
+host-suffix, getui.net
+host-suffix, gepush.com
+host-suffix, igexin.com
+host-suffix, miaozhen.com
+host-suffix, umeng.com
+host-keyword, umengcloud
+
+#广告
+host-suffix, doubleclick-cn.net
+
+#用户分析
+host-keyword, app-analytics
+host-keyword, analytics.
+host-keyword, volceapplog
+host-suffix, static.chartbeat.com
+
+#host-suffix, guide-acs.taobao.com
+#host-suffix, fclog.baidu.com
+#host-suffix, hm.baidu.com
+
