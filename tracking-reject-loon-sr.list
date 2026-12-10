@@ -127,3 +127,14 @@ DOMAIN-SUFFIX,adobegenuine.com
 #host-suffix, adobe.com
 DOMAIN-KEYWORD,genuine.adobe.
 DOMAIN-KEYWORD,licenses.adobe.
+
+# === 前端性能监控与错误遥测探针（零副作用、减少后台冗余请求） ===
+DOMAIN-SUFFIX,nr-data.net
+DOMAIN-SUFFIX,newrelic.com
+DOMAIN-SUFFIX,datadoghq-browser-agent.com
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,bugsnag.com
+DOMAIN-SUFFIX,rollbar.com
+DOMAIN-SUFFIX,raygun.io
+DOMAIN-SUFFIX,speedcurve.com
+DOMAIN-SUFFIX,app-measurement.com
