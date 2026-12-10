@@ -1,0 +1,129 @@
+# ==========================================
+# Pure Tracking, Telemetry & Cookie CMP List
+# Policy: REJECT (Recommended)
+# ==========================================
+
+# === Cookie 隐私合规弹窗管理平台 (CMP) ===
+DOMAIN-SUFFIX,cookieinformation.com
+DOMAIN-SUFFIX,cookiebot.com
+DOMAIN-SUFFIX,onetrust.com
+DOMAIN-SUFFIX,cookielaw.org
+DOMAIN-SUFFIX,optanon.mgr.consensu.org
+DOMAIN-SUFFIX,trustarc.com
+DOMAIN-SUFFIX,truste.com
+DOMAIN-SUFFIX,quantcast.com
+DOMAIN-SUFFIX,consensu.org
+DOMAIN-SUFFIX,didomi.io
+DOMAIN-SUFFIX,usercentrics.eu
+DOMAIN-SUFFIX,usercentrics.com
+DOMAIN-SUFFIX,sourcepoint.mgr.consensu.org
+DOMAIN-SUFFIX,sp-prod.net
+DOMAIN-SUFFIX,termly.io
+DOMAIN-SUFFIX,iubenda.com
+DOMAIN-SUFFIX,osano.com
+DOMAIN-SUFFIX,civiccomputing.com
+DOMAIN-SUFFIX,complianz.io
+DOMAIN-SUFFIX,cookieyes.com
+DOMAIN-SUFFIX,gdpr-legal-cookie.com
+DOMAIN-SUFFIX,consentmanager.net
+DOMAIN-SUFFIX,evidon.com
+DOMAIN-SUFFIX,crownpeak.com
+DOMAIN-SUFFIX,securiti.ai
+DOMAIN-SUFFIX,ketch.com
+DOMAIN-SUFFIX,transcent.io
+DOMAIN-SUFFIX,ensighten.com
+DOMAIN-SUFFIX,tealiumiq.com
+
+# === B2B 营销与邮件已读像素追踪 ===
+DOMAIN-SUFFIX,clickdimensions.com
+DOMAIN-SUFFIX,mktoresp.com
+DOMAIN-SUFFIX,pardot.com
+DOMAIN-SUFFIX,eloqua.com
+DOMAIN-SUFFIX,hs-analytics.net
+DOMAIN-SUFFIX,hs-banner.com
+DOMAIN-SUFFIX,hscollectedforms.net
+DOMAIN-SUFFIX,track.hubspot.com
+DOMAIN-SUFFIX,ml314.com
+DOMAIN-SUFFIX,bizible.com
+DOMAIN-SUFFIX,demandbase.com
+DOMAIN-SUFFIX,6sc.co
+DOMAIN-SUFFIX,clearbit.com
+DOMAIN-SUFFIX,zoominfo.com
+
+# === 独立邮件开信率追踪插件 ===
+DOMAIN-SUFFIX,mailtrack.io
+DOMAIN-SUFFIX,yesware.com
+DOMAIN-SUFFIX,bananatag.com
+DOMAIN-SUFFIX,streak.com
+DOMAIN-SUFFIX,mixmax.com
+DOMAIN-SUFFIX,boomeranggmail.com
+DOMAIN-SUFFIX,cirrushq.com
+DOMAIN-SUFFIX,getsidekick.com
+DOMAIN,o.aolcdn.com
+
+# === 网页行为热力图与会话录制分析 ===
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,hotjar.io
+DOMAIN-SUFFIX,mouseflow.com
+DOMAIN-SUFFIX,fullstory.com
+DOMAIN-SUFFIX,crazyegg.com
+DOMAIN-SUFFIX,luckyorange.com
+DOMAIN-SUFFIX,clarity.ms
+DOMAIN-SUFFIX,heap.io
+DOMAIN-SUFFIX,heapanalytics.com
+DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+
+# === 跨站数据经纪商与广告归因遥测 ===
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,scorecardresearch.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,criteo.net
+DOMAIN-SUFFIX,taboola.com
+DOMAIN-SUFFIX,outbrain.com
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,bluekai.com
+DOMAIN-SUFFIX,krxd.net
+DOMAIN-SUFFIX,exelator.com
+DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,omtrdc.net
+DOMAIN-SUFFIX,2o7.net
+DOMAIN-SUFFIX,adjust.com
+DOMAIN-SUFFIX,appsflyer.com
+
+# === 本地原有推送、广告与统计（完整保留） ===
+#个性化推送
+DOMAIN-SUFFIX,getui.com
+DOMAIN-SUFFIX,getui.net
+DOMAIN-SUFFIX,gepush.com
+DOMAIN-SUFFIX,igexin.com
+DOMAIN-SUFFIX,miaozhen.com
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-KEYWORD,umengcloud
+
+#广告
+DOMAIN-SUFFIX,doubleclick-cn.net
+
+#用户分析
+DOMAIN-KEYWORD,app-analytics
+DOMAIN-KEYWORD,analytics.
+DOMAIN-KEYWORD,volceapplog
+DOMAIN-SUFFIX,static.chartbeat.com
+
+#host-suffix, guide-acs.taobao.com
+#host-suffix, fclog.baidu.com
+#host-suffix, hm.baidu.com
+
+#Adobe服务器
+DOMAIN-SUFFIX,adobe.io
+DOMAIN-SUFFIX,adobegenuine.com
+#host-suffix, adobe.com
+DOMAIN-KEYWORD,genuine.adobe.
+DOMAIN-KEYWORD,licenses.adobe.
