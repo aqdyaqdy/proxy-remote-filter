@@ -138,3 +138,7 @@ DOMAIN-SUFFIX,rollbar.com
 DOMAIN-SUFFIX,raygun.io
 DOMAIN-SUFFIX,speedcurve.com
 DOMAIN-SUFFIX,app-measurement.com
+
+# === 微软系统与 Office/Edge 诊断遥测 ===
+DOMAIN,events.data.microsoft.com
+DOMAIN,vortex.data.microsoft.com
