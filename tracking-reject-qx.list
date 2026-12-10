@@ -121,3 +121,9 @@ host-suffix, static.chartbeat.com
 #host-suffix, fclog.baidu.com
 #host-suffix, hm.baidu.com
 
+#Adobe服务器
+host-suffix, adobe.io
+host-suffix, adobegenuine.com
+#host-suffix, adobe.com
+host-keyword, genuine.adobe.
+host-keyword, licenses.adobe.
