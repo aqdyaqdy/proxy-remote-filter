@@ -127,3 +127,14 @@ host-suffix, adobegenuine.com
 #host-suffix, adobe.com
 host-keyword, genuine.adobe.
 host-keyword, licenses.adobe.
+
+# === 前端性能监控与错误遥测探针（零副作用、减少后台冗余请求） ===
+host-suffix, nr-data.net
+host-suffix, newrelic.com
+host-suffix, datadoghq-browser-agent.com
+host-suffix, browser-intake-datadoghq.com
+host-suffix, bugsnag.com
+host-suffix, rollbar.com
+host-suffix, raygun.io
+host-suffix, speedcurve.com
+host-suffix, app-measurement.com
