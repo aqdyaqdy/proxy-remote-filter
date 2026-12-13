@@ -179,6 +179,19 @@ host, prreqcroab.icu
 host, c.ltmsphrcl.net
 host-suffix, quantserve.com
 
+# === BBC 伴随广告监测、竞价、调研与遥测 ===
+host-suffix, dv.tech
+host-suffix, doubleverify.com
+host-suffix, webcontentassessor.com
+host-suffix, adsafeprotected.com
+host-suffix, gscontxt.net
+host-suffix, the-ozone-project.com
+host-suffix, edigitalsurvey.com
+
+
+
+
+
 
 
 
