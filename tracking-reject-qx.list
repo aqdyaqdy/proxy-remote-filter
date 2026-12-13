@@ -3,22 +3,21 @@
 # Policy: REJECT (Recommended)
 # ==========================================
 
-# === Cookie 隐私合规弹窗管理平台 (CMP) ===
+# === 1. Cookie 隐私合规弹窗管理平台 (CMP) ===
 host-suffix, cookieinformation.com
 host-suffix, cookiebot.com
 host-suffix, onetrust.com
 host-suffix, onetrust.io
 host-suffix, cookielaw.org
-host-suffix, optanon.mgr.consensu.org
+#host-suffix, consensu.org
+#host-suffix, optanon.mgr.consensu.org
+#host-suffix, sourcepoint.mgr.consensu.org
+host-suffix, sp-prod.net
 host-suffix, trustarc.com
 host-suffix, truste.com
-host-suffix, quantcast.com
-host-suffix, consensu.org
 host-suffix, didomi.io
 host-suffix, usercentrics.eu
 host-suffix, usercentrics.com
-host-suffix, sourcepoint.mgr.consensu.org
-host-suffix, sp-prod.net
 host-suffix, termly.io
 host-suffix, iubenda.com
 host-suffix, osano.com
@@ -31,12 +30,126 @@ host-suffix, evidon.com
 host-suffix, crownpeak.com
 host-suffix, securiti.ai
 host-suffix, ketch.com
+host-suffix, ketchjs.com
+host-suffix, ketchcdn.com
 host-suffix, transcent.io
 host-suffix, ensighten.com
 host-suffix, tealiumiq.com
-host-suffix, chartbeat.net
+host, fundingchoicesmessages.google.com
 
-# === B2B 营销与邮件已读像素追踪 ===
+# === 2. 程序化广告竞价、投放、可见性与安全监测 ===
+host-suffix, doubleclick.net
+host-suffix, doubleclick-cn.net
+#host-suffix, googletagmanager.com
+host-suffix, criteo.com
+host-suffix, criteo.net
+host-suffix, taboola.com
+host-suffix, outbrain.com
+host-suffix, rubiconproject.com
+host-suffix, pubmatic.com
+host-suffix, openx.net
+host-suffix, adnxs.com
+host-suffix, adsrvr.org
+host-suffix, smartadserver.com
+host-suffix, indexww.com
+host-suffix, amazon-adsystem.com
+host-suffix, ssp.yahoo.com
+host-suffix, teads.tv
+host-suffix, 4dex.io
+host-suffix, lijit.com
+host-suffix, app-ads-services.com
+host-suffix, 3lift.com
+host-suffix, casalemedia.com
+host-suffix, fastclick.net
+host-suffix, wknd.ai
+host-suffix, brightline.tv
+host-suffix, ad-delivery.net
+host-suffix, stickyadstv.com
+host-suffix, dv.tech
+host-suffix, doubleverify.com
+host-suffix, webcontentassessor.com
+host-suffix, adsafeprotected.com
+host-suffix, confiant-integrations.net
+host-suffix, tblcontent.com
+host-suffix, pix.pub
+host-suffix, merequartz.com
+host-suffix, saintlytones.com
+host-suffix, qovani.com
+
+# === 3. 受众画像、跨站归因与营销/推送追踪 ===
+host-suffix, scorecardresearch.com
+host-suffix, bluekai.com
+host-suffix, krxd.net
+host-suffix, exelator.com
+host-suffix, demdex.net
+host-suffix, omtrdc.net
+host-suffix, 2o7.net
+host-suffix, adjust.com
+host-suffix, appsflyer.com
+host-suffix, mplat-ppcprotect.com
+host-suffix, crwdcntrl.net
+host-suffix, permutive.app
+host-suffix, cxense.com
+host-suffix, gscontxt.net
+host-suffix, the-ozone-project.com
+host-suffix, imrworldwide.com
+host-suffix, appboycdn.com
+host-suffix, knotch.com
+host-suffix, knotch-cdn.com
+host-suffix, trueanthem.com
+host-suffix, mothdesert.com
+host-suffix, btloader.com
+host-suffix, cdnbasket.net
+host-suffix, dns-finder.com
+host, i.clean.gg
+host, prreqcroab.icu
+host, c.ltmsphrcl.net
+host, prod.idgraph.dt.fox
+
+# === 4. 网页行为热力图、会话录制与站点统计 ===
+host-suffix, google-analytics.com
+host-suffix, quantcast.com
+host-suffix, quantserve.com
+host-suffix, chartbeat.net
+host-suffix, static.chartbeat.com
+host-suffix, hotjar.com
+host-suffix, hotjar.io
+host-suffix, mouseflow.com
+host-suffix, fullstory.com
+host-suffix, crazyegg.com
+host-suffix, luckyorange.com
+host-suffix, clarity.ms
+host-suffix, heap.io
+host-suffix, heapanalytics.com
+host-suffix, mixpanel.com
+host-suffix, amplitude.com
+host-suffix, segment.io
+host-suffix, segment.com
+host-suffix, optimizely.com
+host-suffix, ugdturner.com
+host-suffix, edigitalsurvey.com
+host-suffix, bouncex.net
+host-suffix, bounceexchange.com
+host, static.cloudflareinsights.com
+host, dotcom.bbc-reporting-api.app
+host-keyword, app-analytics
+host-keyword, analytics.
+host-keyword, volceapplog
+#host-suffix, fclog.baidu.com
+#host-suffix, hm.baidu.com
+
+# === 5. 前端性能监控与错误遥测探针 ===
+host-suffix, nr-data.net
+host-suffix, newrelic.com
+host-suffix, datadoghq-browser-agent.com
+host-suffix, browser-intake-datadoghq.com
+host-suffix, bugsnag.com
+host-suffix, rollbar.com
+host-suffix, raygun.io
+host-suffix, speedcurve.com
+host-suffix, app-measurement.com
+
+# === 6. B2B 营销与邮件已读/开信率追踪 ===
 host-suffix, clickdimensions.com
 host-suffix, mktoresp.com
 host-suffix, pardot.com
@@ -51,8 +164,6 @@ host-suffix, demandbase.com
 host-suffix, 6sc.co
 host-suffix, clearbit.com
 host-suffix, zoominfo.com
-
-# === 独立邮件开信率追踪插件 ===
 host-suffix, mailtrack.io
 host-suffix, yesware.com
 host-suffix, bananatag.com
@@ -63,46 +174,12 @@ host-suffix, cirrushq.com
 host-suffix, getsidekick.com
 host, o.aolcdn.com
 
-# === 网页行为热力图与会话录制分析 ===
-host-suffix, hotjar.com
-host-suffix, hotjar.io
-host-suffix, mouseflow.com
-host-suffix, fullstory.com
-host-suffix, crazyegg.com
-host-suffix, luckyorange.com
-host-suffix, clarity.ms
-host-suffix, heap.io
-host-suffix, heapanalytics.com
-host-suffix, mixpanel.com
-host-suffix, amplitude.com
-host-suffix, segment.io
-host-suffix, segment.com
+# === 7. 系统、推送与特定软件服务 ===
+# 微软诊断遥测
+host, events.data.microsoft.com
+host, vortex.data.microsoft.com
 
-# === 跨站数据经纪商与广告归因遥测 ===
-host-suffix, doubleclick.net
-host-suffix, google-analytics.com
-host-suffix, googletagmanager.com
-host-suffix, scorecardresearch.com
-host-suffix, criteo.com
-host-suffix, criteo.net
-host-suffix, taboola.com
-host-suffix, outbrain.com
-host-suffix, rubiconproject.com
-host-suffix, pubmatic.com
-host-suffix, openx.net
-host-suffix, adnxs.com
-host-suffix, bluekai.com
-host-suffix, krxd.net
-host-suffix, exelator.com
-host-suffix, demdex.net
-host-suffix, omtrdc.net
-host-suffix, 2o7.net
-host-suffix, adjust.com
-host-suffix, appsflyer.com
-host-suffix, mplat-ppcprotect.com
-
-# === 本地原有推送、广告与统计（完整保留） ===
-#个性化推送
+# 国内推送与统计
 host-suffix, getui.com
 host-suffix, getui.net
 host-suffix, gepush.com
@@ -110,108 +187,11 @@ host-suffix, igexin.com
 host-suffix, miaozhen.com
 host-suffix, umeng.com
 host-keyword, umengcloud
-
-#广告
-host-suffix, doubleclick-cn.net
-
-#用户分析
-host-keyword, app-analytics
-host-keyword, analytics.
-host-keyword, volceapplog
-host-suffix, static.chartbeat.com
-
 #host-suffix, guide-acs.taobao.com
-#host-suffix, fclog.baidu.com
-#host-suffix, hm.baidu.com
 
-#Adobe服务器
+# Adobe 相关
 host-suffix, adobe.io
 host-suffix, adobegenuine.com
 #host-suffix, adobe.com
 host-keyword, genuine.adobe.
 host-keyword, licenses.adobe.
-
-# === 前端性能监控与错误遥测探针（零副作用、减少后台冗余请求） ===
-host-suffix, nr-data.net
-host-suffix, newrelic.com
-host-suffix, datadoghq-browser-agent.com
-host-suffix, browser-intake-datadoghq.com
-host-suffix, bugsnag.com
-host-suffix, rollbar.com
-host-suffix, raygun.io
-host-suffix, speedcurve.com
-host-suffix, app-measurement.com
-
-# === 微软系统与 Office/Edge 诊断遥测 ===
-host, events.data.microsoft.com
-host, vortex.data.microsoft.com
-
-# === 词典/媒体伴随广告竞价与统计 ===
-host-suffix, teads.tv
-host-suffix, 4dex.io
-host-suffix, lijit.com
-host, static.cloudflareinsights.com
-host-suffix, mothdesert.com
-host-suffix, app-ads-services.com
-host-suffix, 3lift.com
-host-suffix, casalemedia.com
-
-# === CNN 伴随广告竞价、视频广告、受众追踪与遥测 ===
-host-suffix, fastclick.net
-host-suffix, wknd.ai
-host-suffix, brightline.tv
-host-suffix, amazon-adsystem.com
-host-suffix, indexww.com
-host-suffix, smartadserver.com
-host-suffix, adsrvr.org
-host-suffix, ad-delivery.net
-host-suffix, stickyadstv.com
-host-suffix, crwdcntrl.net
-host-suffix, permutive.app
-host-suffix, cxense.com
-host-suffix, optimizely.com
-host-suffix, ugdturner.com
-host-suffix, bouncex.net
-host-suffix, bounceexchange.com
-host-suffix, btloader.com
-host-suffix, cdnbasket.net
-host-suffix, dns-finder.com
-host, i.clean.gg
-host, prreqcroab.icu
-host, c.ltmsphrcl.net
-host-suffix, quantserve.com
-
-# === BBC 伴随广告监测、竞价、调研与遥测 ===
-host-suffix, dv.tech
-host-suffix, doubleverify.com
-host-suffix, webcontentassessor.com
-host-suffix, adsafeprotected.com
-host-suffix, gscontxt.net
-host-suffix, the-ozone-project.com
-host-suffix, edigitalsurvey.com
-
-# === Fox News 伴随收视率测量、广告竞价、营销推送与 CMP ===
-host-suffix, imrworldwide.com
-host-suffix, ssp.yahoo.com
-host-suffix, confiant-integrations.net
-host-suffix, tblcontent.com
-host-suffix, pix.pub
-host-suffix, merequartz.com
-host-suffix, saintlytones.com
-host-suffix, qovani.com
-host-suffix, appboycdn.com
-host-suffix, knotch.com
-host-suffix, knotch-cdn.com
-host-suffix, trueanthem.com
-host, fundingchoicesmessages.google.com
-host-suffix, ketchjs.com
-host-suffix, ketchcdn.com
-
-
-
-
-
-
-
-
-
