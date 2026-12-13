@@ -153,3 +153,35 @@ host-suffix, mothdesert.com
 host-suffix, app-ads-services.com
 host-suffix, 3lift.com
 host-suffix, casalemedia.com
+
+# === CNN 伴随广告竞价、视频广告、受众追踪与遥测 ===
+host-suffix, fastclick.net
+host-suffix, wknd.ai
+host-suffix, brightline.tv
+host-suffix, amazon-adsystem.com
+host-suffix, indexww.com
+host-suffix, smartadserver.com
+host-suffix, adsrvr.org
+host-suffix, ad-delivery.net
+host-suffix, stickyadstv.com
+host-suffix, crwdcntrl.net
+host-suffix, permutive.app
+host-suffix, cxense.com
+host-suffix, optimizely.com
+host-suffix, ugdturner.com
+host-suffix, bouncex.net
+host-suffix, bounceexchange.com
+host-suffix, btloader.com
+host-suffix, cdnbasket.net
+host-suffix, dns-finder.com
+host, i.clean.gg
+host, prreqcroab.icu
+host, c.ltmsphrcl.net
+host-suffix, quantserve.com
+
+
+
+
+
+
+
