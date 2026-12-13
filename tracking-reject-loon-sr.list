@@ -3,22 +3,21 @@
 # Policy: REJECT (Recommended)
 # ==========================================
 
-# === Cookie 隐私合规弹窗管理平台 (CMP) ===
+# === 1. Cookie 隐私合规弹窗管理平台 (CMP) ===
 DOMAIN-SUFFIX,cookieinformation.com
 DOMAIN-SUFFIX,cookiebot.com
 DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,onetrust.io
 DOMAIN-SUFFIX,cookielaw.org
-DOMAIN-SUFFIX,optanon.mgr.consensu.org
+#host-suffix, consensu.org
+#host-suffix, optanon.mgr.consensu.org
+#host-suffix, sourcepoint.mgr.consensu.org
+DOMAIN-SUFFIX,sp-prod.net
 DOMAIN-SUFFIX,trustarc.com
 DOMAIN-SUFFIX,truste.com
-DOMAIN-SUFFIX,quantcast.com
-DOMAIN-SUFFIX,consensu.org
 DOMAIN-SUFFIX,didomi.io
 DOMAIN-SUFFIX,usercentrics.eu
 DOMAIN-SUFFIX,usercentrics.com
-DOMAIN-SUFFIX,sourcepoint.mgr.consensu.org
-DOMAIN-SUFFIX,sp-prod.net
 DOMAIN-SUFFIX,termly.io
 DOMAIN-SUFFIX,iubenda.com
 DOMAIN-SUFFIX,osano.com
@@ -31,12 +30,126 @@ DOMAIN-SUFFIX,evidon.com
 DOMAIN-SUFFIX,crownpeak.com
 DOMAIN-SUFFIX,securiti.ai
 DOMAIN-SUFFIX,ketch.com
+DOMAIN-SUFFIX,ketchjs.com
+DOMAIN-SUFFIX,ketchcdn.com
 DOMAIN-SUFFIX,transcent.io
 DOMAIN-SUFFIX,ensighten.com
 DOMAIN-SUFFIX,tealiumiq.com
-DOMAIN-SUFFIX,chartbeat.net
+DOMAIN,fundingchoicesmessages.google.com
 
-# === B2B 营销与邮件已读像素追踪 ===
+# === 2. 程序化广告竞价、投放、可见性与安全监测 ===
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick-cn.net
+#host-suffix, googletagmanager.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,criteo.net
+DOMAIN-SUFFIX,taboola.com
+DOMAIN-SUFFIX,outbrain.com
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,adsrvr.org
+DOMAIN-SUFFIX,smartadserver.com
+DOMAIN-SUFFIX,indexww.com
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,ssp.yahoo.com
+DOMAIN-SUFFIX,teads.tv
+DOMAIN-SUFFIX,4dex.io
+DOMAIN-SUFFIX,lijit.com
+DOMAIN-SUFFIX,app-ads-services.com
+DOMAIN-SUFFIX,3lift.com
+DOMAIN-SUFFIX,casalemedia.com
+DOMAIN-SUFFIX,fastclick.net
+DOMAIN-SUFFIX,wknd.ai
+DOMAIN-SUFFIX,brightline.tv
+DOMAIN-SUFFIX,ad-delivery.net
+DOMAIN-SUFFIX,stickyadstv.com
+DOMAIN-SUFFIX,dv.tech
+DOMAIN-SUFFIX,doubleverify.com
+DOMAIN-SUFFIX,webcontentassessor.com
+DOMAIN-SUFFIX,adsafeprotected.com
+DOMAIN-SUFFIX,confiant-integrations.net
+DOMAIN-SUFFIX,tblcontent.com
+DOMAIN-SUFFIX,pix.pub
+DOMAIN-SUFFIX,merequartz.com
+DOMAIN-SUFFIX,saintlytones.com
+DOMAIN-SUFFIX,qovani.com
+
+# === 3. 受众画像、跨站归因与营销/推送追踪 ===
+DOMAIN-SUFFIX,scorecardresearch.com
+DOMAIN-SUFFIX,bluekai.com
+DOMAIN-SUFFIX,krxd.net
+DOMAIN-SUFFIX,exelator.com
+DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,omtrdc.net
+DOMAIN-SUFFIX,2o7.net
+DOMAIN-SUFFIX,adjust.com
+DOMAIN-SUFFIX,appsflyer.com
+DOMAIN-SUFFIX,mplat-ppcprotect.com
+DOMAIN-SUFFIX,crwdcntrl.net
+DOMAIN-SUFFIX,permutive.app
+DOMAIN-SUFFIX,cxense.com
+DOMAIN-SUFFIX,gscontxt.net
+DOMAIN-SUFFIX,the-ozone-project.com
+DOMAIN-SUFFIX,imrworldwide.com
+DOMAIN-SUFFIX,appboycdn.com
+DOMAIN-SUFFIX,knotch.com
+DOMAIN-SUFFIX,knotch-cdn.com
+DOMAIN-SUFFIX,trueanthem.com
+DOMAIN-SUFFIX,mothdesert.com
+DOMAIN-SUFFIX,btloader.com
+DOMAIN-SUFFIX,cdnbasket.net
+DOMAIN-SUFFIX,dns-finder.com
+DOMAIN,i.clean.gg
+DOMAIN,prreqcroab.icu
+DOMAIN,c.ltmsphrcl.net
+DOMAIN,prod.idgraph.dt.fox
+
+# === 4. 网页行为热力图、会话录制与站点统计 ===
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,quantcast.com
+DOMAIN-SUFFIX,quantserve.com
+DOMAIN-SUFFIX,chartbeat.net
+DOMAIN-SUFFIX,static.chartbeat.com
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,hotjar.io
+DOMAIN-SUFFIX,mouseflow.com
+DOMAIN-SUFFIX,fullstory.com
+DOMAIN-SUFFIX,crazyegg.com
+DOMAIN-SUFFIX,luckyorange.com
+DOMAIN-SUFFIX,clarity.ms
+DOMAIN-SUFFIX,heap.io
+DOMAIN-SUFFIX,heapanalytics.com
+DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,optimizely.com
+DOMAIN-SUFFIX,ugdturner.com
+DOMAIN-SUFFIX,edigitalsurvey.com
+DOMAIN-SUFFIX,bouncex.net
+DOMAIN-SUFFIX,bounceexchange.com
+DOMAIN,static.cloudflareinsights.com
+DOMAIN,dotcom.bbc-reporting-api.app
+DOMAIN-KEYWORD,app-analytics
+DOMAIN-KEYWORD,analytics.
+DOMAIN-KEYWORD,volceapplog
+#host-suffix, fclog.baidu.com
+#host-suffix, hm.baidu.com
+
+# === 5. 前端性能监控与错误遥测探针 ===
+DOMAIN-SUFFIX,nr-data.net
+DOMAIN-SUFFIX,newrelic.com
+DOMAIN-SUFFIX,datadoghq-browser-agent.com
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,bugsnag.com
+DOMAIN-SUFFIX,rollbar.com
+DOMAIN-SUFFIX,raygun.io
+DOMAIN-SUFFIX,speedcurve.com
+DOMAIN-SUFFIX,app-measurement.com
+
+# === 6. B2B 营销与邮件已读/开信率追踪 ===
 DOMAIN-SUFFIX,clickdimensions.com
 DOMAIN-SUFFIX,mktoresp.com
 DOMAIN-SUFFIX,pardot.com
@@ -51,8 +164,6 @@ DOMAIN-SUFFIX,demandbase.com
 DOMAIN-SUFFIX,6sc.co
 DOMAIN-SUFFIX,clearbit.com
 DOMAIN-SUFFIX,zoominfo.com
-
-# === 独立邮件开信率追踪插件 ===
 DOMAIN-SUFFIX,mailtrack.io
 DOMAIN-SUFFIX,yesware.com
 DOMAIN-SUFFIX,bananatag.com
@@ -63,46 +174,12 @@ DOMAIN-SUFFIX,cirrushq.com
 DOMAIN-SUFFIX,getsidekick.com
 DOMAIN,o.aolcdn.com
 
-# === 网页行为热力图与会话录制分析 ===
-DOMAIN-SUFFIX,hotjar.com
-DOMAIN-SUFFIX,hotjar.io
-DOMAIN-SUFFIX,mouseflow.com
-DOMAIN-SUFFIX,fullstory.com
-DOMAIN-SUFFIX,crazyegg.com
-DOMAIN-SUFFIX,luckyorange.com
-DOMAIN-SUFFIX,clarity.ms
-DOMAIN-SUFFIX,heap.io
-DOMAIN-SUFFIX,heapanalytics.com
-DOMAIN-SUFFIX,mixpanel.com
-DOMAIN-SUFFIX,amplitude.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,segment.com
+# === 7. 系统、推送与特定软件服务 ===
+# 微软诊断遥测
+DOMAIN,events.data.microsoft.com
+DOMAIN,vortex.data.microsoft.com
 
-# === 跨站数据经纪商与广告归因遥测 ===
-DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,google-analytics.com
-DOMAIN-SUFFIX,googletagmanager.com
-DOMAIN-SUFFIX,scorecardresearch.com
-DOMAIN-SUFFIX,criteo.com
-DOMAIN-SUFFIX,criteo.net
-DOMAIN-SUFFIX,taboola.com
-DOMAIN-SUFFIX,outbrain.com
-DOMAIN-SUFFIX,rubiconproject.com
-DOMAIN-SUFFIX,pubmatic.com
-DOMAIN-SUFFIX,openx.net
-DOMAIN-SUFFIX,adnxs.com
-DOMAIN-SUFFIX,bluekai.com
-DOMAIN-SUFFIX,krxd.net
-DOMAIN-SUFFIX,exelator.com
-DOMAIN-SUFFIX,demdex.net
-DOMAIN-SUFFIX,omtrdc.net
-DOMAIN-SUFFIX,2o7.net
-DOMAIN-SUFFIX,adjust.com
-DOMAIN-SUFFIX,appsflyer.com
-DOMAIN-SUFFIX,mplat-ppcprotect.com
-
-# === 本地原有推送、广告与统计（完整保留） ===
-#个性化推送
+# 国内推送与统计
 DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,gepush.com
@@ -110,108 +187,11 @@ DOMAIN-SUFFIX,igexin.com
 DOMAIN-SUFFIX,miaozhen.com
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-KEYWORD,umengcloud
-
-#广告
-DOMAIN-SUFFIX,doubleclick-cn.net
-
-#用户分析
-DOMAIN-KEYWORD,app-analytics
-DOMAIN-KEYWORD,analytics.
-DOMAIN-KEYWORD,volceapplog
-DOMAIN-SUFFIX,static.chartbeat.com
-
 #host-suffix, guide-acs.taobao.com
-#host-suffix, fclog.baidu.com
-#host-suffix, hm.baidu.com
 
-#Adobe服务器
+# Adobe 相关
 DOMAIN-SUFFIX,adobe.io
 DOMAIN-SUFFIX,adobegenuine.com
 #host-suffix, adobe.com
 DOMAIN-KEYWORD,genuine.adobe.
 DOMAIN-KEYWORD,licenses.adobe.
-
-# === 前端性能监控与错误遥测探针（零副作用、减少后台冗余请求） ===
-DOMAIN-SUFFIX,nr-data.net
-DOMAIN-SUFFIX,newrelic.com
-DOMAIN-SUFFIX,datadoghq-browser-agent.com
-DOMAIN-SUFFIX,browser-intake-datadoghq.com
-DOMAIN-SUFFIX,bugsnag.com
-DOMAIN-SUFFIX,rollbar.com
-DOMAIN-SUFFIX,raygun.io
-DOMAIN-SUFFIX,speedcurve.com
-DOMAIN-SUFFIX,app-measurement.com
-
-# === 微软系统与 Office/Edge 诊断遥测 ===
-DOMAIN,events.data.microsoft.com
-DOMAIN,vortex.data.microsoft.com
-
-# === 词典/媒体伴随广告竞价与统计 ===
-DOMAIN-SUFFIX,teads.tv
-DOMAIN-SUFFIX,4dex.io
-DOMAIN-SUFFIX,lijit.com
-DOMAIN,static.cloudflareinsights.com
-DOMAIN-SUFFIX,mothdesert.com
-DOMAIN-SUFFIX,app-ads-services.com
-DOMAIN-SUFFIX,3lift.com
-DOMAIN-SUFFIX,casalemedia.com
-
-# === CNN 伴随广告竞价、视频广告、受众追踪与遥测 ===
-DOMAIN-SUFFIX,fastclick.net
-DOMAIN-SUFFIX,wknd.ai
-DOMAIN-SUFFIX,brightline.tv
-DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,indexww.com
-DOMAIN-SUFFIX,smartadserver.com
-DOMAIN-SUFFIX,adsrvr.org
-DOMAIN-SUFFIX,ad-delivery.net
-DOMAIN-SUFFIX,stickyadstv.com
-DOMAIN-SUFFIX,crwdcntrl.net
-DOMAIN-SUFFIX,permutive.app
-DOMAIN-SUFFIX,cxense.com
-DOMAIN-SUFFIX,optimizely.com
-DOMAIN-SUFFIX,ugdturner.com
-DOMAIN-SUFFIX,bouncex.net
-DOMAIN-SUFFIX,bounceexchange.com
-DOMAIN-SUFFIX,btloader.com
-DOMAIN-SUFFIX,cdnbasket.net
-DOMAIN-SUFFIX,dns-finder.com
-DOMAIN,i.clean.gg
-DOMAIN,prreqcroab.icu
-DOMAIN,c.ltmsphrcl.net
-DOMAIN-SUFFIX,quantserve.com
-
-# === BBC 伴随广告监测、竞价、调研与遥测 ===
-DOMAIN-SUFFIX,dv.tech
-DOMAIN-SUFFIX,doubleverify.com
-DOMAIN-SUFFIX,webcontentassessor.com
-DOMAIN-SUFFIX,adsafeprotected.com
-DOMAIN-SUFFIX,gscontxt.net
-DOMAIN-SUFFIX,the-ozone-project.com
-DOMAIN-SUFFIX,edigitalsurvey.com
-
-# === Fox News 伴随收视率测量、广告竞价、营销推送与 CMP ===
-DOMAIN-SUFFIX,imrworldwide.com
-DOMAIN-SUFFIX,ssp.yahoo.com
-DOMAIN-SUFFIX,confiant-integrations.net
-DOMAIN-SUFFIX,tblcontent.com
-DOMAIN-SUFFIX,pix.pub
-DOMAIN-SUFFIX,merequartz.com
-DOMAIN-SUFFIX,saintlytones.com
-DOMAIN-SUFFIX,qovani.com
-DOMAIN-SUFFIX,appboycdn.com
-DOMAIN-SUFFIX,knotch.com
-DOMAIN-SUFFIX,knotch-cdn.com
-DOMAIN-SUFFIX,trueanthem.com
-DOMAIN,fundingchoicesmessages.google.com
-DOMAIN-SUFFIX,ketchjs.com
-DOMAIN-SUFFIX,ketchcdn.com
-
-
-
-
-
-
-
-
-
