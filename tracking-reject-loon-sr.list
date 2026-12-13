@@ -137,6 +137,7 @@ DOMAIN-KEYWORD,analytics.
 DOMAIN-KEYWORD,volceapplog
 #host-suffix, fclog.baidu.com
 #host-suffix, hm.baidu.com
+DOMAIN-SUFFIX,qchannel01.cn
 
 # === 5. 前端性能监控与错误遥测探针 ===
 DOMAIN-SUFFIX,nr-data.net
