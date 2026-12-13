@@ -188,7 +188,22 @@ host-suffix, gscontxt.net
 host-suffix, the-ozone-project.com
 host-suffix, edigitalsurvey.com
 
-
+# === Fox News 伴随收视率测量、广告竞价、营销推送与 CMP ===
+host-suffix, imrworldwide.com
+host-suffix, ssp.yahoo.com
+host-suffix, confiant-integrations.net
+host-suffix, tblcontent.com
+host-suffix, pix.pub
+host-suffix, merequartz.com
+host-suffix, saintlytones.com
+host-suffix, qovani.com
+host-suffix, appboycdn.com
+host-suffix, knotch.com
+host-suffix, knotch-cdn.com
+host-suffix, trueanthem.com
+host, fundingchoicesmessages.google.com
+host-suffix, ketchjs.com
+host-suffix, ketchcdn.com
 
 
 
