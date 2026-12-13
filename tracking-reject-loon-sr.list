@@ -143,3 +143,11 @@ DOMAIN-SUFFIX,app-measurement.com
 # === 微软系统与 Office/Edge 诊断遥测 ===
 DOMAIN,events.data.microsoft.com
 DOMAIN,vortex.data.microsoft.com
+
+# === 词典/媒体伴随广告竞价与统计 ===
+DOMAIN-SUFFIX,teads.tv
+DOMAIN-SUFFIX,4dex.io
+DOMAIN-SUFFIX,lijit.com
+DOMAIN,static.cloudflareinsights.com
+DOMAIN-SUFFIX,mothdesert.com
+DOMAIN-SUFFIX,app-ads-services.com
