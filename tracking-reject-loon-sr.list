@@ -188,7 +188,22 @@ DOMAIN-SUFFIX,gscontxt.net
 DOMAIN-SUFFIX,the-ozone-project.com
 DOMAIN-SUFFIX,edigitalsurvey.com
 
-
+# === Fox News 伴随收视率测量、广告竞价、营销推送与 CMP ===
+DOMAIN-SUFFIX,imrworldwide.com
+DOMAIN-SUFFIX,ssp.yahoo.com
+DOMAIN-SUFFIX,confiant-integrations.net
+DOMAIN-SUFFIX,tblcontent.com
+DOMAIN-SUFFIX,pix.pub
+DOMAIN-SUFFIX,merequartz.com
+DOMAIN-SUFFIX,saintlytones.com
+DOMAIN-SUFFIX,qovani.com
+DOMAIN-SUFFIX,appboycdn.com
+DOMAIN-SUFFIX,knotch.com
+DOMAIN-SUFFIX,knotch-cdn.com
+DOMAIN-SUFFIX,trueanthem.com
+DOMAIN,fundingchoicesmessages.google.com
+DOMAIN-SUFFIX,ketchjs.com
+DOMAIN-SUFFIX,ketchcdn.com
 
 
 
