@@ -137,6 +137,7 @@ host-keyword, analytics.
 host-keyword, volceapplog
 #host-suffix, fclog.baidu.com
 #host-suffix, hm.baidu.com
+host-suffix, qchannel01.cn
 
 # === 5. 前端性能监控与错误遥测探针 ===
 host-suffix, nr-data.net
