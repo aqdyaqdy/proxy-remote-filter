@@ -179,6 +179,19 @@ DOMAIN,prreqcroab.icu
 DOMAIN,c.ltmsphrcl.net
 DOMAIN-SUFFIX,quantserve.com
 
+# === BBC 伴随广告监测、竞价、调研与遥测 ===
+DOMAIN-SUFFIX,dv.tech
+DOMAIN-SUFFIX,doubleverify.com
+DOMAIN-SUFFIX,webcontentassessor.com
+DOMAIN-SUFFIX,adsafeprotected.com
+DOMAIN-SUFFIX,gscontxt.net
+DOMAIN-SUFFIX,the-ozone-project.com
+DOMAIN-SUFFIX,edigitalsurvey.com
+
+
+
+
+
 
 
 
