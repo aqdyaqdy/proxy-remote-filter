@@ -7,6 +7,7 @@
 host-suffix, cookieinformation.com
 host-suffix, cookiebot.com
 host-suffix, onetrust.com
+host-suffix, onetrust.io
 host-suffix, cookielaw.org
 host-suffix, optanon.mgr.consensu.org
 host-suffix, trustarc.com
@@ -33,6 +34,7 @@ host-suffix, ketch.com
 host-suffix, transcent.io
 host-suffix, ensighten.com
 host-suffix, tealiumiq.com
+host-suffix, chartbeat.net
 
 # === B2B 营销与邮件已读像素追踪 ===
 host-suffix, clickdimensions.com
