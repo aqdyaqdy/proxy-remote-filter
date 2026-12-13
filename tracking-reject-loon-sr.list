@@ -7,6 +7,7 @@
 DOMAIN-SUFFIX,cookieinformation.com
 DOMAIN-SUFFIX,cookiebot.com
 DOMAIN-SUFFIX,onetrust.com
+DOMAIN-SUFFIX,onetrust.io
 DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,optanon.mgr.consensu.org
 DOMAIN-SUFFIX,trustarc.com
@@ -33,6 +34,7 @@ DOMAIN-SUFFIX,ketch.com
 DOMAIN-SUFFIX,transcent.io
 DOMAIN-SUFFIX,ensighten.com
 DOMAIN-SUFFIX,tealiumiq.com
+DOMAIN-SUFFIX,chartbeat.net
 
 # === B2B 营销与邮件已读像素追踪 ===
 DOMAIN-SUFFIX,clickdimensions.com
