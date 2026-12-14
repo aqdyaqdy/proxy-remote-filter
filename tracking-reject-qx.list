@@ -202,7 +202,7 @@ host, a6.pinterest.com
 host, ct.pinterest.com
 host, tr.snapchat.com
 host, tr6.snapchat.com
-host, ir.ebaystatic.com
+#host, ir.ebaystatic.com
 host-suffix, tapad.com
 
 
