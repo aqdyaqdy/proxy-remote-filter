@@ -196,3 +196,15 @@ DOMAIN-SUFFIX,adobegenuine.com
 #host-suffix, adobe.com
 DOMAIN-KEYWORD,genuine.adobe.
 DOMAIN-KEYWORD,licenses.adobe.
+
+# === eBay 伴随社交广告像素、跨屏图谱与曝光归因上报 ===
+DOMAIN,a6.pinterest.com
+DOMAIN,ct.pinterest.com
+DOMAIN,tr.snapchat.com
+DOMAIN,tr6.snapchat.com
+DOMAIN,ir.ebaystatic.com
+DOMAIN-SUFFIX,tapad.com
+
+
+
+
