@@ -196,3 +196,15 @@ host-suffix, adobegenuine.com
 #host-suffix, adobe.com
 host-keyword, genuine.adobe.
 host-keyword, licenses.adobe.
+
+# === eBay 伴随社交广告像素、跨屏图谱与曝光归因上报 ===
+host, a6.pinterest.com
+host, ct.pinterest.com
+host, tr.snapchat.com
+host, tr6.snapchat.com
+host, ir.ebaystatic.com
+host-suffix, tapad.com
+
+
+
+
