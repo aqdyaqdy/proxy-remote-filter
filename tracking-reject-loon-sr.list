@@ -43,7 +43,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 #host-suffix, googletagmanager.com
 DOMAIN-SUFFIX,criteo.com
 DOMAIN-SUFFIX,criteo.net
-DOMAIN-SUFFIX,taboola.com
+;host-suffix, taboola.com
 DOMAIN-SUFFIX,outbrain.com
 DOMAIN-SUFFIX,rubiconproject.com
 DOMAIN-SUFFIX,pubmatic.com
@@ -53,7 +53,7 @@ DOMAIN-SUFFIX,adsrvr.org
 DOMAIN-SUFFIX,smartadserver.com
 DOMAIN-SUFFIX,indexww.com
 DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,ssp.yahoo.com
+;host-suffix, ssp.yahoo.com
 DOMAIN-SUFFIX,teads.tv
 DOMAIN-SUFFIX,4dex.io
 DOMAIN-SUFFIX,lijit.com
@@ -68,13 +68,13 @@ DOMAIN-SUFFIX,stickyadstv.com
 DOMAIN-SUFFIX,dv.tech
 DOMAIN-SUFFIX,doubleverify.com
 DOMAIN-SUFFIX,webcontentassessor.com
-DOMAIN-SUFFIX,adsafeprotected.com
-DOMAIN-SUFFIX,confiant-integrations.net
-DOMAIN-SUFFIX,tblcontent.com
-DOMAIN-SUFFIX,pix.pub
-DOMAIN-SUFFIX,merequartz.com
-DOMAIN-SUFFIX,saintlytones.com
-DOMAIN-SUFFIX,qovani.com
+;host-suffix, adsafeprotected.com
+;host-suffix, confiant-integrations.net
+;host-suffix, tblcontent.com
+;host-suffix, pix.pub
+;host-suffix, merequartz.com
+;host-suffix, saintlytones.com
+;host-suffix, qovani.com
 
 # === 3. 受众画像、跨站归因与营销/推送追踪 ===
 DOMAIN-SUFFIX,scorecardresearch.com
