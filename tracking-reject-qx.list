@@ -41,24 +41,16 @@ host, fundingchoicesmessages.google.com
 host-suffix, doubleclick.net
 host-suffix, doubleclick-cn.net
 #host-suffix, googletagmanager.com
-host-suffix, criteo.com
-host-suffix, criteo.net
-;host-suffix, taboola.com
 host-suffix, outbrain.com
-host-suffix, rubiconproject.com
-host-suffix, pubmatic.com
 host-suffix, openx.net
 host-suffix, adnxs.com
 host-suffix, adsrvr.org
 host-suffix, smartadserver.com
 host-suffix, indexww.com
-host-suffix, amazon-adsystem.com
-;host-suffix, ssp.yahoo.com
 host-suffix, teads.tv
 host-suffix, 4dex.io
 host-suffix, lijit.com
 host-suffix, app-ads-services.com
-host-suffix, 3lift.com
 host-suffix, casalemedia.com
 host-suffix, fastclick.net
 host-suffix, wknd.ai
@@ -68,20 +60,12 @@ host-suffix, stickyadstv.com
 host-suffix, dv.tech
 host-suffix, doubleverify.com
 host-suffix, webcontentassessor.com
-;host-suffix, adsafeprotected.com
-;host-suffix, confiant-integrations.net
-;host-suffix, tblcontent.com
-;host-suffix, pix.pub
-;host-suffix, merequartz.com
-;host-suffix, saintlytones.com
-;host-suffix, qovani.com
 
 # === 3. 受众画像、跨站归因与营销/推送追踪 ===
 host-suffix, scorecardresearch.com
 host-suffix, bluekai.com
 host-suffix, krxd.net
 host-suffix, exelator.com
-host-suffix, demdex.net
 host-suffix, omtrdc.net
 host-suffix, 2o7.net
 host-suffix, adjust.com
@@ -92,10 +76,7 @@ host-suffix, permutive.app
 host-suffix, cxense.com
 host-suffix, gscontxt.net
 host-suffix, the-ozone-project.com
-host-suffix, imrworldwide.com
 host-suffix, appboycdn.com
-host-suffix, knotch.com
-host-suffix, knotch-cdn.com
 host-suffix, trueanthem.com
 host-suffix, mothdesert.com
 host-suffix, btloader.com
