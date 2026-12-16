@@ -41,24 +41,16 @@ DOMAIN,fundingchoicesmessages.google.com
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doubleclick-cn.net
 #host-suffix, googletagmanager.com
-DOMAIN-SUFFIX,criteo.com
-DOMAIN-SUFFIX,criteo.net
-;host-suffix, taboola.com
 DOMAIN-SUFFIX,outbrain.com
-DOMAIN-SUFFIX,rubiconproject.com
-DOMAIN-SUFFIX,pubmatic.com
 DOMAIN-SUFFIX,openx.net
 DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,adsrvr.org
 DOMAIN-SUFFIX,smartadserver.com
 DOMAIN-SUFFIX,indexww.com
-DOMAIN-SUFFIX,amazon-adsystem.com
-;host-suffix, ssp.yahoo.com
 DOMAIN-SUFFIX,teads.tv
 DOMAIN-SUFFIX,4dex.io
 DOMAIN-SUFFIX,lijit.com
 DOMAIN-SUFFIX,app-ads-services.com
-DOMAIN-SUFFIX,3lift.com
 DOMAIN-SUFFIX,casalemedia.com
 DOMAIN-SUFFIX,fastclick.net
 DOMAIN-SUFFIX,wknd.ai
@@ -68,20 +60,12 @@ DOMAIN-SUFFIX,stickyadstv.com
 DOMAIN-SUFFIX,dv.tech
 DOMAIN-SUFFIX,doubleverify.com
 DOMAIN-SUFFIX,webcontentassessor.com
-;host-suffix, adsafeprotected.com
-;host-suffix, confiant-integrations.net
-;host-suffix, tblcontent.com
-;host-suffix, pix.pub
-;host-suffix, merequartz.com
-;host-suffix, saintlytones.com
-;host-suffix, qovani.com
 
 # === 3. 受众画像、跨站归因与营销/推送追踪 ===
 DOMAIN-SUFFIX,scorecardresearch.com
 DOMAIN-SUFFIX,bluekai.com
 DOMAIN-SUFFIX,krxd.net
 DOMAIN-SUFFIX,exelator.com
-DOMAIN-SUFFIX,demdex.net
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,2o7.net
 DOMAIN-SUFFIX,adjust.com
@@ -92,10 +76,7 @@ DOMAIN-SUFFIX,permutive.app
 DOMAIN-SUFFIX,cxense.com
 DOMAIN-SUFFIX,gscontxt.net
 DOMAIN-SUFFIX,the-ozone-project.com
-DOMAIN-SUFFIX,imrworldwide.com
 DOMAIN-SUFFIX,appboycdn.com
-DOMAIN-SUFFIX,knotch.com
-DOMAIN-SUFFIX,knotch-cdn.com
 DOMAIN-SUFFIX,trueanthem.com
 DOMAIN-SUFFIX,mothdesert.com
 DOMAIN-SUFFIX,btloader.com
